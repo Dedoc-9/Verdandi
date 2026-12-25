@@ -12,7 +12,7 @@ Esc, and read back and replayed before it counts as saved. The workshop's own re
 the shell, verifies a saved session when the gate's rows or the sealer run it.
 
 **Author:** Daniel J. Dillberg · **Contact:** [bigdilly95@gmail.com](mailto:bigdilly95@gmail.com)
-**License:** [AGPL-3.0-only](LICENSE); two short shader functions are other authors': [THIRD-PARTY.md](THIRD-PARTY.md)
+**License:** [AGPL-3.0-only](LICENSE); some short functions and the fdlibm files are other authors': [THIRD-PARTY.md](THIRD-PARTY.md)
 
 ## The charter (ratified before the first commit)
 
